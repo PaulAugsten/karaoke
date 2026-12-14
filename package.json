@@ -63,7 +63,7 @@
         "eslint-config-next": "^16.5.0",
         "jsdom": "^31.0.1",
         "knip": "^6.51.1",
-        "semantic-release": "^26.0.1",
+        "semantic-release": "^26.0.2",
         "size-limit": "^14.3.0",
         "supabase": "^3.5.0",
         "tailwindcss": "^4.3.5",
